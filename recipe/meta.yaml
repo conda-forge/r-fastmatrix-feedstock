@@ -3,7 +3,7 @@
 
 package:
   name: r-fastmatrix
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4998e19d2ac48537d22058d5ca6a21c380f80f336f2807c28d791b0b154416f3
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
